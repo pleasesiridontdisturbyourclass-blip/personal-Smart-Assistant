@@ -1,0 +1,21 @@
+WASM 3.0 — JARVIS/FRIDAY Local Multi-Brain Edition
+==================================================
+Tuned for: RTX 3080 Ti (12 GB VRAM) | Ryzen 5 7600X | 16 GB DDR5
+
+1. Pull local models in Ollama:
+     ollama pull gemma4:e4b
+     ollama pull qwen3.5:9b
+     ollama pull nomic-embed-text
+
+2. Optional (keep VRAM clean so models swap instead of spilling to RAM):
+     setx OLLAMA_MAX_LOADED_MODELS 1
+
+3. Extract WASM_3.0_JARVIS.zip into %USERPROFILE%\WASM30
+
+4. Launch:
+     cd %USERPROFILE%\WASM30
+     py -3.14 main.py
+
+Optional voice upgrades:
+  - Local neural TTS (Piper): place en_US-amy-medium.onnx in voices\
+  - Optional online TTS (only when internet is up): set WASM_ONLINE_TTS=1
